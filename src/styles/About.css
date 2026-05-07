@@ -1,0 +1,256 @@
+/* ===== Global ===== */
+.about-container {
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Hero Section ===== */
+.about-hero {
+  flex: 1;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url("../assets/images/turf1.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.about-hero h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.about-hero p {
+  font-size: 18px;
+}
+
+/* ===== About Content Section ===== */
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 70px 10%;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-text h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+  color: #0f2027;
+}
+
+.about-text h3 {
+  margin-top: 20px;
+  color: #2c5364;
+}
+
+.about-text p {
+  margin-bottom: 12px;
+}
+
+.about-image {
+  flex: 1;
+  min-width: 280px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+/* ===== Features Section ===== */
+.about-features {
+  background: #f5f7fa;
+  padding: 70px 10%;
+  text-align: center;
+}
+
+.about-features h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.features-grid {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: white;
+  width: 280px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+.feature-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* ===== Sports Equipment Section ===== */
+.sports-section {
+  padding: 70px 10%;
+  text-align: center;
+}
+
+.sports-section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.sports-grid {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.sport-card {
+  background: #ffffff;
+  width: 320px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+  text-align: left;
+}
+
+.sport-card:hover {
+  transform: translateY(-10px);
+}
+
+.sport-card img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.sport-card h3 {
+  margin-bottom: 15px;
+  color: #0f2027;
+}
+
+.sport-card ul {
+  padding-left: 18px;
+}
+
+.sport-card li {
+  margin-bottom: 8px;
+}
+
+/* ===============================
+        RESPONSIVE DESIGN
+================================ */
+
+/* Tablet */
+@media (max-width: 992px) {
+  .about-content {
+    padding: 50px 5%;
+    gap: 30px;
+  }
+
+  .about-hero h1 {
+    font-size: 34px;
+  }
+
+  .about-hero p {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-text h2 {
+    font-size: 24px;
+  }
+
+  .about-features,
+  .sports-section {
+    padding: 50px 5%;
+  }
+
+  .feature-card,
+  .sport-card {
+    width: 100%;
+    max-width: 350px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .about-hero {
+    height: 50vh;
+  }
+
+  .about-hero h1 {
+    font-size: 26px;
+  }
+
+  .about-hero p {
+    font-size: 14px;
+  }
+}
+/* Carousel Section */
+.about-features {
+  padding: 70px 10%;
+  background: #f5f7fa;
+  text-align: center;
+}
+
+.about-features h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+/* Carousel Image */
+.carousel-img {
+  height: 450px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Caption Styling */
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.carousel-caption h3 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .carousel-img {
+    height: 250px;
+  }
+}

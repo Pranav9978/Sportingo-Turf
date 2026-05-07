@@ -1,0 +1,129 @@
+.slot-container{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.slot-generator{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+.generate-btn{
+background:#4CAF50;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.generate-btn:hover{
+background:#3c9e40;
+}
+
+.add-slot-btn{
+background:#007bff;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.add-slot-btn:hover{
+background:#0056b3;
+}
+
+.add-slot-form{
+background:#f8f9fa;
+padding:20px;
+border-radius:8px;
+margin-bottom:20px;
+border:1px solid #dee2e6;
+}
+
+.add-slot-form h3{
+margin-top:0;
+margin-bottom:15px;
+color:#333;
+}
+
+.form-row{
+display:flex;
+gap:15px;
+margin-bottom:15px;
+align-items:center;
+}
+
+.form-row input,
+.form-row select{
+flex:1;
+padding:10px;
+border:1px solid #ddd;
+border-radius:5px;
+font-size:14px;
+}
+
+.form-row input:focus,
+.form-row select:focus{
+outline:none;
+border-color:#007bff;
+box-shadow:0 0 5px rgba(0,123,255,0.3);
+}
+
+.save-slot-btn{
+background:#28a745;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+cursor:pointer;
+font-weight:600;
+}
+
+.save-slot-btn:hover{
+background:#218838;
+}
+
+.slot-table{
+width:100%;
+border-collapse:collapse;
+}
+
+.slot-table th{
+background:#007bff;
+color:white;
+padding:10px;
+}
+
+.slot-table td{
+padding:10px;
+text-align:center;
+border-bottom:1px solid #eee;
+}
+
+.slot-status.available{
+color:green;
+font-weight:bold;
+}
+
+.slot-status.booked{
+
+font-weight:bold;
+}
+
+.slot-status.unavailable{
+color:gray;
+}
+
+.delete-btn{
+background:#e74c3c;
+color:white;
+border:none;
+padding:5px 10px;
+border-radius:5px;
+cursor:pointer;
+}

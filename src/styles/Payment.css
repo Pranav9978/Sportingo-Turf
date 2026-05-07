@@ -1,0 +1,99 @@
+/* ===============================
+        BACKGROUND SECTION
+================================= */
+.payment-container {
+  flex: 1;
+  background: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+              url("../assets/images/turf1.png");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* ===============================
+        GLASS CARD
+================================= */
+.payment-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.payment-card h2 {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* ===============================
+        INPUTS
+================================= */
+.payment-card input,
+.payment-card select {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: rgba(255,255,255,0.9);
+}
+
+.payment-card input:focus,
+.payment-card select:focus {
+  box-shadow: 0 0 8px #00ff9d;
+}
+
+/* Readonly fields */
+.payment-card input[readonly] {
+  background: #e0e0e0;
+  font-weight: bold;
+}
+
+/* ===============================
+        BUTTON
+================================= */
+.payment-card button {
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #00ff9d, #00c97b);
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.payment-card button:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(135deg, #00e68a, #00b36b);
+}
+
+/* ===============================
+        RESPONSIVE
+================================= */
+@media (max-width: 768px) {
+  .payment-card {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .payment-card {
+    padding: 20px;
+  }
+
+  .payment-card h2 {
+    font-size: 20px;
+  }
+}

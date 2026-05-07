@@ -1,0 +1,138 @@
+/* ===============================
+        NAVBAR MAIN
+================================= */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  padding: 12px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* ===============================
+        LOGO SECTION
+================================= */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: 4rem;
+}
+
+.logo-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.navbar-logo h2 {
+  font-size: 20px;
+  margin: 0;
+  font-family: 'Times New Roman', Times, serif;
+  color: #00ff9d;
+}
+
+/* ===============================
+        LINKS
+================================= */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.navbar-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  position: relative;
+  transition: 0.3s;
+}
+
+/* Hover underline animation */
+.navbar-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background: #00ff9d;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s ease;
+}
+
+.navbar-links a:hover::after {
+  width: 100%;
+}
+
+/* Booking Button */
+.booking-btn {
+  padding: 6px 16px;
+  border-radius: 20px;
+  background: #00ff9d;
+  color: black !important;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.booking-btn:hover {
+  background: #00e68a;
+  transform: scale(1.05);
+}
+
+/* ===============================
+        HAMBURGER MENU
+================================= */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  transition: 0.3s ease;
+}
+
+/* ===============================
+        MOBILE RESPONSIVE
+================================= */
+@media (max-width: 768px) {
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar-links {
+    position: absolute;
+    top: 65px;
+    right: 0;
+    background: #203a43;
+    flex-direction: column;
+    width: 220px;
+    padding: 20px;
+    gap: 15px;
+    transform: translateX(100%);
+    transition: 0.3s ease;
+  }
+
+  .navbar-links.show {
+    transform: translateX(0);
+  }
+
+  .navbar-links a {
+    font-size: 16px;
+  }
+
+  .booking-btn {
+    text-align: center;
+  }
+}

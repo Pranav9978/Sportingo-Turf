@@ -1,0 +1,73 @@
+/* ===============================
+        FOOTER MAIN
+================================= */
+.footer {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  height: 70px;              /* same height like navbar */
+  display: flex;
+  align-items: center;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* ===============================
+        CONTENT AREA
+================================= */
+.footer-content {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 6%;
+}
+
+/* Brand Section */
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-brand img {
+  width: 25px;
+  height: 25px;
+}
+
+.footer-brand h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #00ff9d;
+}
+
+/* Contact Section */
+.footer-contact p {
+  margin: 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* Bottom Line */
+.footer-bottom {
+  display: none;   /* remove extra bottom height */
+}
+
+/* ===============================
+        RESPONSIVE
+================================= */
+@media (max-width: 768px) {
+
+  .footer {
+    height: auto;
+    padding: 10px 0;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 5px;
+  }
+
+  .footer-brand h2 {
+    font-size: 16px;
+  }
+}
